@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.JatreNammaPride"
+        parent="android:style/Theme.Material.NoActionBar">
+
+        <item name="android:windowBackground">#102027</item>
+
+        <item name="android:statusBarColor">#102027</item>
+
+        <item name="android:navigationBarColor">#102027</item>
+
+    </style>
+
+</resources>
